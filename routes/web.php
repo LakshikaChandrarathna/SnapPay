@@ -1,6 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ProductController;
 
 Route::get('/', fn() => view('dashboard'))->name('dashboard');
 
@@ -24,3 +25,11 @@ Route::get('/reports/profit', fn() => view('reports.profit'))->name('reports.pro
 Route::get('/reports/stock', fn() => view('reports.stock'))->name('reports.stock');
 
 Route::get('/settings', fn() => view('settings.index'))->name('settings.index');
+
+
+Route::get('/products', [ProductController::class, 'allproduct']);
+Route::get('/products/addproduct', [ProductController::class, 'addproduct']);
+Route::get('/products/brands', [ProductController::class, 'brands']);
+Route::get('/products/categories', [ProductController::class, 'categories']);
+Route::get('/products/print-barcodes', [ProductController::class, 'printbarcodes']);
+Route::get('/products/units', [ProductController::class, 'units']);
