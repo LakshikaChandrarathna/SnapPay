@@ -51,42 +51,42 @@
                 </div>
             </div> 
 
-            <a href="{{ route('adjustments.index') }}"
+            <a href="{{ route('adjustments') }}"
                 class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#bfddf7]/10 hover:text-white transition-all {{ request()->routeIs('adjustments.*') ? 'bg-[#bfddf7] text-[#203a5b] font-semibold shadow-md' : '' }}">
                 <i
                     class="fa-solid fa-sliders text-lg text-center w-6 {{ request()->routeIs('adjustments.*') ? 'text-[#203a5b]' : 'text-[#bfddf7]' }}"></i>
                 <span class="sidebar-text">Adjustments</span>
             </a>
 
-            <a href="{{ route('quotations.index') }}"
+            <a href="{{ route('quotations') }}"
                 class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#bfddf7]/10 hover:text-white transition-all {{ request()->routeIs('quotations.*') ? 'bg-[#bfddf7] text-[#203a5b] font-semibold shadow-md' : '' }}">
                 <i
                     class="fa-solid fa-file-invoice text-lg text-center w-6 {{ request()->routeIs('quotations.*') ? 'text-[#203a5b]' : 'text-[#bfddf7]' }}"></i>
                 <span class="sidebar-text">Quotations</span>
             </a>
 
-            <a href="{{ route('purchases.index') }}"
+            <a href="{{ route('purchases') }}"
                 class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#bfddf7]/10 hover:text-white transition-all {{ request()->routeIs('purchases.*') ? 'bg-[#bfddf7] text-[#203a5b] font-semibold shadow-md' : '' }}">
                 <i
                     class="fa-solid fa-basket-shopping text-lg text-center w-6 {{ request()->routeIs('purchases.*') ? 'text-[#203a5b]' : 'text-[#bfddf7]' }}"></i>
                 <span class="sidebar-text">Purchases</span>
             </a>
 
-            <a href="{{ route('sales.index') }}"
+            <a href="{{ route('sales') }}"
                 class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#bfddf7]/10 hover:text-white transition-all {{ request()->routeIs('sales.*') ? 'bg-[#bfddf7] text-[#203a5b] font-semibold shadow-md' : '' }}">
                 <i
                     class="fa-solid fa-cart-shopping text-lg text-center w-6 {{ request()->routeIs('sales.*') ? 'text-[#203a5b]' : 'text-[#bfddf7]' }}"></i>
                 <span class="sidebar-text">Sales / POS</span>
             </a>
 
-            <a href="{{ route('returns.index') }}"
+            <a href="{{ route('returns') }}"
                 class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#bfddf7]/10 hover:text-white transition-all {{ request()->routeIs('returns.*') ? 'bg-[#bfddf7] text-[#203a5b] font-semibold shadow-md' : '' }}">
                 <i
                     class="fa-solid fa-arrow-rotate-left text-lg text-center w-6 {{ request()->routeIs('returns.*') ? 'text-[#203a5b]' : 'text-[#bfddf7]' }}"></i>
                 <span class="sidebar-text">Returns</span>
             </a>
 
-            <a href="{{ route('expenses.index') }}"
+            <a href="{{ route('expenses') }}"
                 class="flex items-center gap-3 p-3 rounded-lg hover:bg-[#bfddf7]/10 hover:text-white transition-all {{ request()->routeIs('expenses.*') ? 'bg-[#bfddf7] text-[#203a5b] font-semibold shadow-md' : '' }}">
                 <i
                     class="fa-solid fa-wallet text-lg text-center w-6 {{ request()->routeIs('expenses.*') ? 'text-[#203a5b]' : 'text-[#bfddf7]' }}"></i>
@@ -146,7 +146,7 @@
                 <h2 class="font-bold text-lg text-[#203a5b]">@yield('page_heading', 'Control Panel')</h2>
             </div>
             <div>
-                <a href="{{ route('sales.index') }}"
+                <a href="{{ route('sales') }}"
                     class="bg-[#203a5b] hover:bg-[#203a5b]/90 text-white px-4 py-2 rounded-lg font-medium text-sm transition-all shadow-md shadow-[#203a5b]/10 border border-[#bfddf7]/20">
                     <i class="fa-solid fa-cash-register mr-1 text-[#bfddf7]"></i> Open POS Screen
                 </a>

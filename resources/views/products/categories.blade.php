@@ -1,7 +1,7 @@
 @extends('layout.master')
 
 
-@section('page_heading', 'Dashboard Overview')
+@section('page_heading', 'Products')
 
 @section('content')
 <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">

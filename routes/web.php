@@ -7,12 +7,12 @@ Route::get('/', fn() => view('dashboard'))->name('dashboard');
 
 // Standalone Placeholder View Routes for matching navigation targets
 Route::get('/products', fn() => view('products.index'))->name('products.index');
-Route::get('/adjustments', fn() => view('adjustments.index'))->name('adjustments.index');
-Route::get('/quotations', fn() => view('quotations.index'))->name('quotations.index');
-Route::get('/purchases', fn() => view('purchases.index'))->name('purchases.index');
-Route::get('/sales', fn() => view('sales.index'))->name('sales.index');
-Route::get('/returns', fn() => view('returns.index'))->name('returns.index');
-Route::get('/expenses', fn() => view('expenses.index'))->name('expenses.index');
+Route::get('/adjustments', fn() => view('adjustments'))->name('adjustments');
+Route::get('/quotations', fn() => view('quotations'))->name('quotations');
+Route::get('/purchases', fn() => view('purchases'))->name('purchases');
+Route::get('/sales', fn() => view('sales'))->name('sales');
+Route::get('/returns', fn() => view('returns'))->name('returns');
+Route::get('/expenses', fn() => view('expenses'))->name('expenses');
 
 // People Dropdown Targets
 Route::get('/customers', fn() => view('people.customers'))->name('customers.index');

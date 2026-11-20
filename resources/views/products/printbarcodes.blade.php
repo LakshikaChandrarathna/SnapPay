@@ -1,7 +1,7 @@
 @extends('layout.master')
 
 
-@section('page_heading', 'Dashboard Overview')
+@section('page_heading', 'Products')
 
 @section('content')
 <div class="space-y-6 max-w-4xl mx-auto">

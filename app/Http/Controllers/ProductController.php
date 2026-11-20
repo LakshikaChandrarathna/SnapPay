@@ -24,7 +24,7 @@ class ProductController extends Controller
     {
         // $products = Product::latest()->get(); // Fetch products if model exists
         
-        return view('products.addproduct'); // maps to resources/views/products/index.blade.php
+        return view('products.addproducts'); // maps to resources/views/products/index.blade.php
     }
 
     // Display product brands management page
